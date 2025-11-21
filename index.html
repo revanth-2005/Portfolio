@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revanth Ganesan | Aspiring Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Navbar -->
+      <nav class="navbar">
+        <div class="logo">
+          <img src="/profile.jpg" alt="RG Logo" id="nav-logo">
+          <span>REVANTH <span class="accent">GANESAN</span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1 class="animate-up">From Student to <span class="text-gradient">Software Creator</span>:<br>Focused on Growth and Innovation</h1>
+          <p class="subtitle animate-up delay-1">Aspiring Developer | Frontend Development | AI Automation</p>
+          <div class="cta-buttons animate-up delay-2">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://www.linkedin.com/in/revanth-ganesan/" target="_blank" class="btn btn-outline">Connect on LinkedIn</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- Abstract 3D or geometric shape can go here -->
+          <div class="glowing-orb"></div>
+        </div>
+      </section>
+
+      <!-- Tech Stack Marquee -->
+      <section id="skills" class="tech-stack">
+        <div class="marquee-container">
+          <div class="marquee-content">
+            <!-- Content will be duplicated by JS for infinite scroll -->
+            <span class="tech-item"><i class="fab fa-html5"></i> HTML</span>
+            <span class="tech-item"><i class="fab fa-css3-alt"></i> CSS</span>
+            <span class="tech-item"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="tech-item"><i class="fab fa-react"></i> React</span>
+            <span class="tech-item"><i class="fab fa-python"></i> Python</span>
+            <span class="tech-item"><i class="fab fa-java"></i> Java</span>
+            <span class="tech-item"><i class="fas fa-database"></i> SQL</span>
+            <span class="tech-item"><i class="fas fa-database"></i> MySQL</span>
+            <span class="tech-item"><i class="fas fa-robot"></i> Prompt Engineering</span>
+            <span class="tech-item"><i class="fas fa-project-diagram"></i> N8N</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container grid-2">
+          <div class="about-img-wrapper">
+            <img src="/profile.jpg" alt="Revanth Ganesan" class="profile-img floating">
+            <div class="circle-bg"></div>
+          </div>
+          <div class="about-text">
+            <h2 class="section-title">A Dedicated <span class="accent">Computer Science</span> Individual</h2>
+            <p>I am a dedicated and focused computer science individual with a strong passion for learning and growth. Eager to apply knowledge in an optimistic environment and contribute to a team's success.</p>
+            <p>Proficient in absorbing new concepts and technologies, I possess strong professional and personal skills, including Communication, Leadership, and Team Management. My academic journey at Dr.N.G.P.Institute of Technology has provided a strong foundation.</p>
+            <p>I am actively seeking opportunities in Frontend Development, Data Analysis, and UI/UX Design, focusing on building impactful solutions. I believe in the power of a collaborative spirit and creativity in technology.</p>
+            <div class="tags">
+              <span class="tag">Frontend Development</span>
+              <span class="tag">Data Analyst</span>
+              <span class="tag">UI/UX Designing</span>
+              <span class="tag">Content Creation</span>
+              <span class="tag">Collaborative Spirit</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Content -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2 class="section-title center">Featured <span class="accent">Projects</span></h2>
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+              <div class="project-img">
+                <img src="/seo-automation.png" alt="SEO Automation">
+                <div class="overlay">
+                  <a href="https://github.com/revanth-2005/" target="_blank" class="view-btn">View Details</a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>SEO Automation System Using n8n</h3>
+                <p>Designed an automated SEO content management and reporting system using n8n to streamline keyword tracking and content optimization.</p>
+              </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+              <div class="project-img">
+                <img src="/audiotranscribe.png" alt="AudioTranscribe">
+                <div class="overlay">
+                  <a href="https://github.com/revanth-2005/" target="_blank" class="view-btn">View Details</a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>AudioTranscribe: AI Transcription</h3>
+                <p>Built a Next.js web app with secure authentication for audio-to-text transcription, integrated with cloud APIs for speaker diarization.</p>
+              </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card">
+              <div class="project-img">
+                <img src="/ai-assistant.png" alt="AI Assistant" class="ai-assistant-img">
+                <div class="overlay">
+                  <a href="https://github.com/revanth-2005/" target="_blank" class="view-btn">View Details</a>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>Personal AI Assistant</h3>
+                <p>I was inspired to build something powerful and personal — my very own AI Assistant designed to understand me, speak like an assistant, and make information retrieval effortless. Features include storing personal details, multi-language support, customizable voice options, PDF upload with automatic information extraction, and password-protected uploads.</p>
+              </div>
+            </div>
+          </div>
+          <div class="center-btn">
+            <a href="https://github.com/revanth-2005/" target="_blank" class="btn btn-primary">View All Projects</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community / Social -->
+      <section id="contact" class="contact">
+        <div class="container center-text">
+          <h2 class="section-title">Let's Connect and <span class="accent">Collaborate</span></h2>
+          <p class="subtitle">Follow my journey on professional platforms and feel free to reach out for collaborations or opportunities.</p>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/revanth-ganesan/" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://leetcode.com/Revanth_15/" target="_blank" class="social-icon"><i class="fas fa-code"></i></a>
+            <a href="https://github.com/revanth-2005/" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+            <a href="mailto:revanthganesan39@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <p>&copy; 2025 REVANTH GANESAN. All rights reserved.</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
